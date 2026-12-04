@@ -553,7 +553,9 @@
         "it": "San Pietro/Galleria"
     },
     "Апостол Пётр/Цитаты": {
-        "en": "St. Peter/Quotes"
+        "en": "St. Peter/Quotes",
+        "fr": "Saint-Pierre/Citations",
+        "it": "San Pietro/Citazioni"
     },
     "Арахнисс": {
         "de": "Arackniss",
@@ -1247,7 +1249,9 @@
         "fr": "Verosika Mayday/Galerie/HB Saison 1"
     },
     "Веросика Мейдей/Цитаты": {
-        "en": "Verosika Mayday/Quotes"
+        "en": "Verosika Mayday/Quotes",
+        "fr": "Verosika Mayday/Citations",
+        "it": "Verosika Mayday/Citazioni"
     },
     "Верёвка": {
         "cs": "Rope",
@@ -1281,7 +1285,8 @@
         "hu": "Tavaszi káosz/Galéria"
     },
     "Весеннее обострение/Транскрипт": {
-        "en": "Spring Broken/Transcript"
+        "en": "Spring Broken/Transcript",
+        "fr": "Spring Broken/Transcription"
     },
     "Вечеринка «Сдохни Блиц»": {
         "en": "Anti-Blitzo Party"
@@ -2212,7 +2217,9 @@
         "en": "Zestial/Gallery/HH Season 1"
     },
     "Зестиал/Цитаты": {
-        "en": "Zestial/Quotes"
+        "en": "Zestial/Quotes",
+        "fr": "Zestial/Citations",
+        "it": "Zestial/Citazioni"
     },
     "Зизи": {
         "en": "Zeezi",
@@ -3214,7 +3221,8 @@
         "hu": "Loo Loo Föld (epizód)/Galéria"
     },
     "Лу Лу Ленд/Транскрипт": {
-        "en": "Loo Loo Land (episode)/Transcript"
+        "en": "Loo Loo Land (episode)/Transcript",
+        "fr": "Loo Loo Land (épisode)/Transcription"
     },
     "Лу Лу/Галерея": {
         "es": "Loo Loo/Galería",
@@ -4525,7 +4533,8 @@
         "fr": "Octavia/Galerie/HB Saison 1"
     },
     "Октавия/Цитаты": {
-        "en": "Octavia/Quotes"
+        "en": "Octavia/Quotes",
+        "fr": "Octavia/Citations"
     },
     "Оригинальный саундтрек Адского Босса (второй сезон)": {
         "en": "Helluva Boss: Season Two (Original Soundtrack)",
@@ -4912,7 +4921,9 @@
         "fr": "Paimon/Galerie"
     },
     "Пеймон/Цитаты": {
-        "en": "Paimon/Quotes"
+        "en": "Paimon/Quotes",
+        "fr": "Paimon/Citations",
+        "it": "Paimon/Citazioni"
     },
     "Пентаграмм Сити": {
         "en": "Pentagram City",
@@ -5486,7 +5497,8 @@
     },
     "Роландо/Цитаты": {
         "en": "Rolando/Quotes",
-        "fr": "Martha/Citations"
+        "fr": "Rolando/Citations",
+        "it": "Rolando/Citazioni"
     },
     "Рошель Диаманте": {
         "en": "Rochelle Diamante"
@@ -5548,7 +5560,9 @@
         "en": "Sallie May/Gallery/Merchandise"
     },
     "Салли Мэй/Цитаты": {
-        "en": "Sallie May/Quotes"
+        "en": "Sallie May/Quotes",
+        "fr": "Sallie May/Citations",
+        "it": "Sallie May/Citazioni"
     },
     "Сара Стайлз": {
         "en": "Sarah Stiles",
@@ -5664,7 +5678,9 @@
         "fr": "Sera/Galerie/HH Saison 1"
     },
     "Сера/Цитаты": {
-        "en": "Sera/Quotes"
+        "en": "Sera/Quotes",
+        "fr": "Sera/Citations",
+        "it": "Sera/Citazioni"
     },
     "Серафимы": {
         "en": "Seraphim",
@@ -6414,7 +6430,9 @@
         "en": "Wally Wackford/Gallery/Merchandise"
     },
     "Уолли Уокфорд/Цитаты": {
-        "en": "Wally Wackford/Quotes"
+        "en": "Wally Wackford/Quotes",
+        "fr": "Wally Wackford/Citations",
+        "it": "Wally Wackford/Citazioni"
     },
     "Упс": {
         "cs": "Jejda",
