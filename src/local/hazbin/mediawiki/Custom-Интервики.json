@@ -1641,7 +1641,7 @@
     "Гоэтия": {
         "cs": "Goetia",
         "en": "Goetia",
-        "es": "Goetias"
+        "es": "Goetia"
     },
     "Гравитация": {
         "en": "Gravity",
@@ -4878,7 +4878,8 @@
         "hu": "Hanyag apa/Galéria"
     },
     "Папочки ссорятся/Транскрипт": {
-        "en": "Dad Beat Dad/Transcript"
+        "en": "Dad Beat Dad/Transcript",
+        "fr": "Dad Beat Dad/Transcription"
     },
     "Патина Миллер": {
         "en": "Patina Miller",
@@ -5652,7 +5653,10 @@
     },
     "Сера/Биография": {
         "en": "Sera/History",
-        "it": "Sera/Storia"
+        "es": "Sera/Historia",
+        "fr": "Sera/Histoire",
+        "it": "Sera/Storia",
+        "tr": "Sera/Tarih"
     },
     "Сера/Взаимоотношения": {
         "en": "Sera/Relationships",
@@ -5679,6 +5683,7 @@
     },
     "Сера/Цитаты": {
         "en": "Sera/Quotes",
+        "es": "Sera/Frases",
         "fr": "Sera/Citations",
         "it": "Sera/Citazioni"
     },
