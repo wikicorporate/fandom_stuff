@@ -2007,7 +2007,8 @@
         "pl": "Witamy w niebie/Galeria"
     },
     "Добро пожаловать в Рай/Транскрипт": {
-        "en": "Welcome to Heaven (episode)/Transcript"
+        "en": "Welcome to Heaven (episode)/Transcript",
+        "fr": "Welcome to Heaven (épisode)/Transcription"
     },
     "Дом Асмодея": {
         "en": "House of Asmodeus",
@@ -2299,7 +2300,8 @@
         "hu": "Hol az igazság?/Galéria"
     },
     "Искатели правды/Транскрипт": {
-        "en": "Truth Seekers/Transcript"
+        "en": "Truth Seekers/Transcript",
+        "fr": "Truth Seekers/Transcription"
     },
     "Исповедь Серы": {
         "de": "Seras Geständnis",
@@ -2715,7 +2717,8 @@
         "hu": "Méhkirálynő/Galéria"
     },
     "Королева пчёл/Транскрипт": {
-        "en": "Queen Bee/Transcript"
+        "en": "Queen Bee/Transcript",
+        "fr": "Queen Bee/Transcription"
     },
     "Кортни Рейн Тейлор": {
         "en": "Courtney Raine Taylor"
@@ -4186,6 +4189,9 @@
         "fr": "Puissance de Lilith",
         "tr": "Lilith'in Gücü"
     },
+    "Музей заклинаний": {
+        "en": "Museum of Spells"
+    },
     "Мэгпай Рэйвэн": {
         "en": "Magpie Raven"
     },
@@ -4364,7 +4370,8 @@
         "fr": "New Pentious/Galerie"
     },
     "Новый Пентиус/Транскрипт": {
-        "en": "New Pentious/Transcript"
+        "en": "New Pentious/Transcript",
+        "fr": "New Pentious/Transcription"
     },
     "Норман Ридус": {
         "cs": "Norman Reedus",
@@ -5148,7 +5155,8 @@
         "pl": "Hejka, Rosie!/Galeria"
     },
     "Привет, Рози!/Транскрипт": {
-        "en": "Hello Rosie!/Transcript"
+        "en": "Hello Rosie!/Transcript",
+        "fr": "Hello Rosie!/Transcription"
     },
     "Привет, мам": {
         "en": "Hey Mom",
@@ -6303,7 +6311,8 @@
         "hu": "Ozzie's/Galéria"
     },
     "У Оззи/Транскрипт": {
-        "en": "Ozzie's (episode)/Transcript"
+        "en": "Ozzie's (episode)/Transcript",
+        "fr": "Chez Ozzie (épisode)/Transcription"
     },
     "У нас есть гей-паук": {
         "en": "We Have a Gay Spider",
@@ -6520,7 +6529,8 @@
         "pl": "Księżycowe Żniwa/Galeria"
     },
     "Фестиваль урожайной луны/Транскрипт": {
-        "en": "The Harvest Moon Festival/Transcript"
+        "en": "The Harvest Moon Festival/Transcript",
+        "fr": "Le Festival de la Lune des Moissons/Transcription"
     },
     "ФиззаРолли и друзья": {
         "en": "FizzaRolli 'n Friends",
@@ -6633,7 +6643,8 @@
         "hu": "K.E.R.U.B (epizód)/Galéria"
     },
     "Х.Е.Р.У.В.И.М/Транскрипт": {
-        "en": "C.H.E.R.U.B (episode)/Transcript"
+        "en": "C.H.E.R.U.B (episode)/Transcript",
+        "fr": "C.H.E.R.U.B (épisode)/Transcription"
     },
     "Харви Гильен": {
         "cs": "Harvey Guillén",
@@ -7069,7 +7080,8 @@
         "hu": "A show-nak folytatódnia kell/Galéria"
     },
     "Шоу должно продолжаться/Транскрипт": {
-        "en": "The Show Must Go On/Transcript"
+        "en": "The Show Must Go On/Transcript",
+        "fr": "The Show Must Go On/Transcription"
     },
     "Штаб-квартира И.М.П": {
         "en": "I.M.P Headquarters",
