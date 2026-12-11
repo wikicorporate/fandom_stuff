@@ -2167,7 +2167,8 @@
         "fr": "Silenced/Galerie"
     },
     "Заткнутый/Транскрипт": {
-        "en": "Silenced/Transcript"
+        "en": "Silenced/Transcript",
+        "fr": "Silenced/Transcription"
     },
     "Здание D.H.O.R.K.S.": {
         "en": "D.H.O.R.K.S. Facility"
@@ -2839,7 +2840,8 @@
         "fr": "Pluie hurlante/Galerie"
     },
     "Кричащий дождь/Транскрипт": {
-        "en": "Scream Rain/Transcript"
+        "en": "Scream Rain/Transcript",
+        "fr": "Pluie hurlante/Transcription"
     },
     "Круг Гнева": {
         "en": "Wrath Ring",
@@ -4604,7 +4606,8 @@
         "fr": "Arme de distraction massive/Galerie"
     },
     "Оружие массового отвлечения/Транскрипт": {
-        "en": "Weapon of Mass Distraction/Transcript"
+        "en": "Weapon of Mass Distraction/Transcript",
+        "fr": "Arme de distraction massive/Transcription"
     },
     "Освящённая винтовка Кармайн": {
         "en": "Carmine-Crafted Blessing-Tipped Rifle",
@@ -4797,7 +4800,8 @@
         "fr": "Hazbin Hotel: Behind Closed Doors/Galerie"
     },
     "Отель Хазбин: за закрытыми дверьми/Транскрипт": {
-        "en": "Hazbin Hotel: Behind Closed Doors/Transcript"
+        "en": "Hazbin Hotel: Behind Closed Doors/Transcript",
+        "fr": "Hazbin Hotel: Behind Closed Doors/Transcription"
     },
     "Отец Энджела Даста": {
         "en": "Angel Dust's father",
@@ -4864,7 +4868,8 @@
         "ja": "元カレと元カノの憂鬱/ギャラリー"
     },
     "Охи и вздохи/Транскрипт": {
-        "en": "Exes and Oohs/Transcript"
+        "en": "Exes and Oohs/Transcript",
+        "fr": "Exes and Oohs/Transcription"
     },
     "Папочки ссорятся": {
         "cs": "Otcovský komplex",
@@ -5102,7 +5107,8 @@
         "fr": "Curtain Call/Galerie"
     },
     "Последний звонок/Транскрипт": {
-        "en": "Curtain Call/Transcript"
+        "en": "Curtain Call/Transcript",
+        "fr": "Curtain Call/Transcription"
     },
     "Посмотри на это": {
         "en": "Look At This!",
@@ -5626,7 +5632,8 @@
         "fr": "It's A Deal/Galerie"
     },
     "Сделка/Транскрипт": {
-        "en": "It's A Deal/Transcript"
+        "en": "It's A Deal/Transcript",
+        "fr": "It's A Deal/Transcription"
     },
     "Севиафан фон Элдрич": {
         "de": "Seviathan von Eldritch",
@@ -6410,7 +6417,8 @@
         "hu": "Csillagles/Galéria"
     },
     "Увидеть звёзды/Транскрипт": {
-        "en": "Seeing Stars/Transcript"
+        "en": "Seeing Stars/Transcript",
+        "fr": "Seeing Stars/Transcription"
     },
     "Уиллоу Уокфорд": {
         "en": "Willow Wackford"
@@ -6815,7 +6823,8 @@
         "hu": "A Cirkusz/Galéria"
     },
     "Цирк/Транскрипт": {
-        "en": "The Circus/Transcript"
+        "en": "The Circus/Transcript",
+        "fr": "Le Cirque/Transcription"
     },
     "Чарли Морнингстар": {
         "cs": "Charlie Morningstarová",
