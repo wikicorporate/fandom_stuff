@@ -274,7 +274,8 @@
         "hu": "Hell's Belles/Galéria"
     },
     "Адские красавицы/Транскрипт": {
-        "en": "Hell's Belles/Transcript"
+        "en": "Hell's Belles/Transcript",
+        "fr": "Hell's Belles/Transcription"
     },
     "Адский Босс": {
         "cs": "Helluva Boss",
@@ -943,13 +944,14 @@
     "Бэд-трип Мокси": {
         "en": "Moxxie's Bad Trip",
         "es": "Moxxie's Bad Trip",
-        "fr": "Moxxie's Bad Trip",
+        "fr": "Le Bad Trip de Moxxie",
         "ja": "Moxxie's Bad Trip",
         "pt-br": "Moxxie's Bad Trip",
         "th": "Moxxie's Bad Trip"
     },
     "В руках Энджела": {
         "en": "In the Arms of an Angel",
+        "es": "In the Arms of an Angel",
         "fr": "In the Arms of an Angel"
     },
     "Валентино": {
@@ -1601,7 +1603,8 @@
         "pl": "Osiedle Kanibali"
     },
     "Город немафии": {
-        "en": "Notamafia Town"
+        "en": "Notamafia Town",
+        "es": "Notamafia Town"
     },
     "Городок херувимов": {
         "en": "Cherub Towne",
@@ -1693,7 +1696,8 @@
         "pl": "Grzesznica (odcinek)/Galeria"
     },
     "Грехждество/Транскрипт": {
-        "en": "Sinsmas (episode)/Transcript"
+        "en": "Sinsmas (episode)/Transcript",
+        "fr": "Sinsmas (épisode)/Transcription"
     },
     "Грешники": {
         "en": "Sinners",
@@ -2053,7 +2057,8 @@
         "hu": "Szellemb***ók/Galéria"
     },
     "Духотрахи/Транскрипт": {
-        "en": "Ghostf**kers/Transcript"
+        "en": "Ghostf**kers/Transcript",
+        "fr": "Ghostf**kers/Transcription"
     },
     "Души (валюта)": {
         "en": "Souls",
@@ -2929,7 +2934,8 @@
         "pl": "Mózg całego planu/Galeria"
     },
     "Кукловод/Транскрипт": {
-        "en": "Mastermind (episode)/Transcript"
+        "en": "Mastermind (episode)/Transcript",
+        "fr": "Mastermind (épisode)/Transcription"
     },
     "Кэролайн Иннербихлер": {
         "en": "Caroline Innerbichler"
@@ -3765,6 +3771,7 @@
     },
     "Мир — это сцена": {
         "en": "The World Is a Stage",
+        "es": "The World Is a Stage",
         "fr": "The World Is a Stage"
     },
     "Миссис Мейберри": {
@@ -4144,6 +4151,7 @@
     },
     "Монолог Чарли": {
         "en": "Charlie's Monologue",
+        "es": "Charlie's Monologue",
         "fr": "Charlie's Monologue"
     },
     "Монтаж Столица": {
@@ -4183,7 +4191,8 @@
         "hu": "Vadnyugati balhé/Galéria"
     },
     "Мощь Запада/Транскрипт": {
-        "en": "Western Energy/Transcript"
+        "en": "Western Energy/Transcript",
+        "fr": "Western Energy/Transcription"
     },
     "Мощь Лилит": {
         "en": "Might of Lilith",
@@ -4199,6 +4208,7 @@
     },
     "Настоящая сюрреалистическая сделка": {
         "en": "A Real Surreal Deal",
+        "es": "A Real Surreal Deal",
         "fr": "A Real Surreal Deal"
     },
     "Начни с «прости»": {
@@ -4258,7 +4268,8 @@
         "hu": "Nyári Tábor/Galéria"
     },
     "Незадачливые туристы/Транскрипт": {
-        "en": "Unhappy Campers/Transcript"
+        "en": "Unhappy Campers/Transcript",
+        "fr": "Unhappy Campers/Transcription"
     },
     "Незначительные персонажи": {
         "en": "Minor Characters",
@@ -4479,6 +4490,7 @@
     },
     "Одна маленькая драка": {
         "en": "One Little Brawl",
+        "es": "One Little Brawl",
         "fr": "One Little Brawl"
     },
     "Ожерелье матери Столаса": {
@@ -4907,6 +4919,7 @@
     },
     "Паучий поставщик": {
         "en": "Spider Provider",
+        "es": "Spider Provider",
         "fr": "Spider Provider"
     },
     "Пеймон": {
@@ -5044,6 +5057,7 @@
     },
     "Пожалуйста, не пой": {
         "en": "Please Don't Sing",
+        "es": "Please Don't Sing",
         "fr": "Please Don't Sing"
     },
     "Полетт Джонс": {
@@ -5081,7 +5095,8 @@
         "hu": "Telihold/Galéria"
     },
     "Полнолуние/Транскрипт": {
-        "en": "The Full Moon/Transcript"
+        "en": "The Full Moon/Transcript",
+        "fr": "La Pleine lune/Transcription"
     },
     "Порностудия": {
         "en": "Porn Studios",
@@ -5166,6 +5181,7 @@
     },
     "Привет, мам": {
         "en": "Hey Mom",
+        "es": "Hey Mom",
         "fr": "Hey Mom"
     },
     "Приворотное зелье": {
@@ -5212,6 +5228,7 @@
     },
     "Пришли новости": {
         "en": "Send News",
+        "es": "Send News",
         "fr": "Send News"
     },
     "Проблемы с нами": {
@@ -5228,6 +5245,7 @@
     },
     "Профессиональная сучка": {
         "en": "Professional Bitch",
+        "es": "Professional Bitch",
         "fr": "Professional Bitch"
     },
     "Пэрри Грипп": {
@@ -5236,6 +5254,7 @@
     },
     "Пятьдесят оттенков яйца": {
         "en": "Fifty Shades of Egg",
+        "es": "Fifty Shades of Egg",
         "fr": "Fifty Shades of Egg"
     },
     "Радио убило видео-звезду": {
@@ -5347,6 +5366,7 @@
     },
     "Распутная паучья поп-полька": {
         "en": "Slutty Spider Polka Pop",
+        "es": "Slutty Spider Polka Pop",
         "fr": "Slutty Spider Polka Pop"
     },
     "Рассказчик": {
@@ -5784,7 +5804,8 @@
         "hu": "MAMMON CSODÁLATOS SZEZONKÖZI ZENEI KÜLÖNLEGESSÉGE (Fizzarollival)/Galéria"
     },
     "Специальное среднесезонное великолепное музыкальное предложение Маммона (feat Физзаролли)/Транскрипт": {
-        "en": "MAMMON'S MAGNIFICENT MUSICAL MID-SEASON SPECIAL (ft Fizzarolli)/Transcript"
+        "en": "MAMMON'S MAGNIFICENT MUSICAL MID-SEASON SPECIAL (ft Fizzarolli)/Transcript",
+        "fr": "MAMMON'S MAGNIFICENT MUSICAL MID-SEASON SPECIAL (ft Fizzarolli)/Transcription"
     },
     "Справься со мной": {
         "en": "Handle Me",
@@ -6084,6 +6105,7 @@
     },
     "Сэр Пентиус нахрен подыхает": {
         "en": "Sir Pentious Fucking Dies",
+        "es": "Sir Pentious Fucking Dies",
         "fr": "Sir Pentious Fucking Dies"
     },
     "Сэр Пентиус/Биография": {
@@ -6132,7 +6154,8 @@
         "fr": "Sir Pentious/Citations"
     },
     "Таблетки счастья": {
-        "en": "Happy Pills"
+        "en": "Happy Pills",
+        "es": "Pastillas Felices"
     },
     "Театр Маммона": {
         "en": "Mammon Theatre",
@@ -6273,7 +6296,8 @@
         "hu": "Békülő túra/Galéria"
     },
     "Тур прощений/Транскрипт": {
-        "en": "Apology Tour/Transcript"
+        "en": "Apology Tour/Transcript",
+        "fr": "Apology Tour/Transcription"
     },
     "Ты будешь в порядке": {
         "cs": "You Will Be Okay",
@@ -6324,6 +6348,7 @@
     },
     "У нас есть гей-паук": {
         "en": "We Have a Gay Spider",
+        "es": "We Have a Gay Spider",
         "fr": "We Have a Gay Spider"
     },
     "У тебя есть сила (большое шоу Милли)": {
@@ -6478,7 +6503,8 @@
         "hu": "Upsz/Galéria"
     },
     "Упс/Транскрипт": {
-        "en": "Oops/Transcript"
+        "en": "Oops/Transcript",
+        "fr": "Oops/Transcription"
     },
     "Услышь мою надежду": {
         "de": "Meine Hoffnung",
@@ -7324,10 +7350,12 @@
     },
     "Этого малыша зовут Хаск": {
         "en": "This Little Darling Is Husk",
+        "es": "This Little Darling Is Husk",
         "fr": "This Little Darling Is Husk"
     },
     "Эту малышку зовут Ниффти": {
         "en": "This Little Darling Is Niffty",
+        "es": "This Little Darling Is Niffty",
         "fr": "This Little Darling Is Niffty"
     },
     "Эшли Николс": {
