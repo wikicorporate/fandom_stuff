@@ -1600,7 +1600,8 @@
         "fr": "Faubourg Cannibale",
         "hu": "Cannibal Town kerület",
         "it": "Cannibal Town",
-        "pl": "Osiedle Kanibali"
+        "pl": "Osiedle Kanibali",
+        "tr": "Yamyam Kasabası"
     },
     "Город немафии": {
         "en": "Notamafia Town",
@@ -1938,7 +1939,8 @@
     },
     "Джошуа Томар": {
         "en": "Joshua Tomar",
-        "es": "Joshua Tomar"
+        "es": "Joshua Tomar",
+        "fr": "Joshua Tomar"
     },
     "Джоэл Перес": {
         "en": "Joel Perez",
