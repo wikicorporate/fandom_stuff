@@ -20,7 +20,7 @@
 }
 
 /* Навбар */
-:is(.fandom-community-header :is(a, .wds-dropdown__toggle-chevron), .page-counter__value, .page-counter__label, .wiki-tools .wds-button.wds-is-secondary):hover {
+:is(.fandom-community-header :is(a, .wds-dropdown__toggle-chevron), .wiki-tools .wds-button.wds-is-secondary):hover {
     color: var(--l);
 }
 .fandom-sticky-header {
@@ -55,6 +55,9 @@
             .wds-dropdown-level-nested .wds-dropdown-level-nested__content {
                 background-color: var(--p);
                 border-radius: var(--br-14);
+                animation: 0.85s cubic-bezier(0, 0, 0.1, 1) 0s 1 normal forwards running tt;
+                opacity: 0;
+                transition: 0.3s;
             }
             & > li {
                 & > :is(a, .wds-dropdown__placeholder) {
