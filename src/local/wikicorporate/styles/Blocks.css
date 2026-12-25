@@ -48,6 +48,11 @@
     --wds-dropdown-linked-item-color: var(--l);
     --wds-dropdown-linked-item-background-color: transparent;
     --wds-dropdown-scrollable-shadow-color: transparent;
+    .wds-dropdown__content, .wds-dropdown-level-nested__content {
+        animation: 0.85s cubic-bezier(0, 0, 0.1, 1) 0s 1 normal forwards running tt;
+        opacity: 0;
+        transition: 0.3s;
+    }   
     .wds-dropdown__content {
         background-color: var(--p);
         border-radius: var(--br-14);
@@ -55,9 +60,6 @@
             .wds-dropdown-level-nested .wds-dropdown-level-nested__content {
                 background-color: var(--p);
                 border-radius: var(--br-14);
-                animation: 0.85s cubic-bezier(0, 0, 0.1, 1) 0s 1 normal forwards running tt;
-                opacity: 0;
-                transition: 0.3s;
             }
             & > li {
                 & > :is(a, .wds-dropdown__placeholder) {
