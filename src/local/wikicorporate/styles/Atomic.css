@@ -100,7 +100,7 @@ body {
     --h: var(--b-main);
     --cp: var(--b-main);
     --template: linear-gradient(90deg, var(--blur) 0%, rgb(from var(--pb) r g b / 60%) 100%), linear-gradient(0deg, var(--blur) 0%, rgb(from var(--pb) r g b / 60%) 100%), var(--cp);
-    --scroll: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    --scroll: linear-gradient(var(--pt) 0 0) content-box, linear-gradient(var(--pt) 0 0);
     --color-slide: linear-gradient(var(--l) 50%, var(--s) 50%);
     --color-stop: linear-gradient(to top, var(--l) 33%, var(--s) 67%);
     --card: linear-gradient(45deg, transparent 5%, var(--l) 50%, transparent 99%);
