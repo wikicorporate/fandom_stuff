@@ -41,8 +41,7 @@
     --w: var(--theme-warning-color);
     --su: var(--theme-success-color);
     /* Основное пространство без глобальных элементов */
-    .resizable-container, #fandom-mobile-wrapper,
-    .wds-dropdown, .wds-dropdown__content {
+    .resizable-container, #fandom-mobile-wrapper, .wds-dropdown, .wds-dropdown__content {
         --theme-border-color: var(--s);
     }
 }
