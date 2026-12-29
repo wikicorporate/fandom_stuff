@@ -115,13 +115,16 @@
         "en": "Loremaster"
     },
     "Люцифер": {
-        "en": "Lucifer"
+        "en": "Lucifer",
+        "uk": "Люцифер"
     },
     "Малина": {
-        "en": "Malina"
+        "en": "Malina",
+        "uk": "Малина"
     },
     "Модеус": {
-        "en": "Modeus"
+        "en": "Modeus",
+        "uk": "Модеус"
     },
     "Мрачная гавань": {
         "en": "Gloomhaven Comic"
@@ -130,7 +133,8 @@
         "en": "Lewd Music"
     },
     "Пандемоника": {
-        "en": "Pandemonica"
+        "en": "Pandemonica",
+        "uk": "Пандемоніка"
     },
     "Полиция": {
         "en": "The Police"
@@ -178,6 +182,7 @@
         "en": "Helltaker vs. Monster Camp"
     },
     "Цербер": {
-        "en": "Cerberus"
+        "en": "Cerberus",
+        "uk": "Цербер"
     }
 }
