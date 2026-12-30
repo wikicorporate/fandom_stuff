@@ -1,2 +1,2 @@
-<includeonly>{{#invoke:Интервики|e|{{PAGENAME}}}}</includeonly>
+<includeonly>{{#invoke:Интервики|e}}</includeonly></includeonly>
 <noinclude>[[Категория:Шаблоны/Данные]] </noinclude>
