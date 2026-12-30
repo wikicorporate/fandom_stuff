@@ -1,9 +1,7 @@
 /* Навбоксы и инфобоксы */
-.t-navbox,
-.page-content .portable-infobox {
+.t-navbox, .page-content .portable-infobox {
     background-attachment: scroll;
 }
-
 .page-content .portable-infobox .pi-header {
     border-image: var(--i-b) 50 / 50px / 5px stretch !important;
     filter: var(--f-header);
