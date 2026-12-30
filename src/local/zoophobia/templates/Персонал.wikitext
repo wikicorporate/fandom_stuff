@@ -8,7 +8,7 @@
 </tr>
 <tr>
 <td class="t-staff__role">Администраторы</td>
-<td class="t-staff__users"> [[{{ns:2}}:Voidan Dether|Voidan Dether]]</td>
+<td class="t-staff__users"> </td>
 </tr>
 <tr>
 <td class="t-staff__role">Модераторы контента</td>
