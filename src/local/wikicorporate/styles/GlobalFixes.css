@@ -186,8 +186,7 @@ html:not(.ve-active) .page.has-right-rail {
         position: relative !important;
         top: 0 !important;
         z-index: 0;
-        .right-rail-wrapper,
-        .WikiaRail {
+        .right-rail-wrapper, .WikiaRail {
             --right-rail-background-color: transparent;
             padding: 0;
             display: flex;
@@ -199,9 +198,7 @@ html:not(.ve-active) .page.has-right-rail {
             & > .rail-tabs-content {
                 padding: 0 18px;
             }
-            .rail-module,
-            .module,
-            .content-review__widget {
+            .rail-module, .module, .content-review__widget {
                 padding: 8px;
                 margin-top: 18px;
                 overflow: visible;
@@ -210,22 +207,18 @@ html:not(.ve-active) .page.has-right-rail {
                     position: relative;
                     margin-bottom: 0;
                 }
-                .recent-wiki-activity__page-title,
-                .recent-wiki-activity__username,
-                .rail-module__list > li {
-                    overflow: unset;
-                    text-overflow: unset;
+                .recent-wiki-activity__page-title, .recent-wiki-activity__username, .rail-module__list > li {
+                    overflow: visible;
+                    text-overflow: visible;
                 }
                 .recent-wiki-activity__page-title {
                     white-space: unset;
                 }
             }
-            #rail-tab-panel-overview:not(:has(.content-review__widget)),
-            #WikiaRail.is-ready,
-            .sticky-modules-wrapper,
-            .rail-module,
-            .module,
-            .custom-rail-modules {
+            .rail-module:last-child {
+                margin-bottom: 18px;
+            }
+            #rail-tab-panel-overview:not(:has(.content-review__widget)), #WikiaRail.is-ready, .sticky-modules-wrapper, .rail-module, .module, .custom-rail-modules {
                 position: relative;
                 display: flex;
                 flex-direction: column;
@@ -294,10 +287,7 @@ html:not(.ve-active) .page.has-right-rail {
     .wds-widget-frame__content {
         padding: 0;
     }
-    .alice-carousel__stage,
-    .alice-carousel__stage-item,
-    .slider-item,
-    .wds-card-vertical {
+    .alice-carousel__stage, .alice-carousel__stage-item, .slider-item, .wds-card-vertical {
         width: 100% !important;
     }
     .alice-carousel__stage {
@@ -383,8 +373,7 @@ html:not(.ve-active) .page.has-right-rail {
     .pi-caption {
         color: var(--pt);
     }
-    .pi-data-label,
-    .pi-data-value {
+    .pi-data-label, .pi-data-value {
         hyphens: none;
     }
     .wds-tabs {
@@ -535,8 +524,7 @@ audio {
         position: absolute;
         transform: translate(-11px, -18px);
     }
-    &::-webkit-media-controls-current-time-display,
-    &::-webkit-media-controls-time-remaining-display {
+    &::-webkit-media-controls-current-time-display, &::-webkit-media-controls-time-remaining-display {
         text-shadow: none !important;
     }
 }
@@ -557,14 +545,8 @@ audio {
 
 /* Кнопки */
 body.skin-fandomdesktop {
-    .main-container .resizable-container,
-    #mw-teleport-target,
-    .lightboxContainer,
-    .EditorModal__content,
-    [class^="Modal_content"],
-    .EditorForm__actions {
-        .wds-button,
-        .cdx-button,
+    .main-container .resizable-container, #mw-teleport-target, .lightboxContainer, .EditorModal__content, [class^="Modal_content"], .EditorForm__actions {
+        .wds-button, .cdx-button,
         button:not(.mw-collapsible-toggle, .category-layout-selector__item),
         input[type="button"],
         .oo-ui-buttonElement > input.oo-ui-buttonElement-button,
@@ -729,8 +711,7 @@ body.skin-fandomdesktop {
             fill: var(--cC);
         }
     }
-    .community-navigation__fandom-heart,
-    .global-action__item .wds-avatar.wds-avatar--square:hover::after {
+    .community-navigation__fandom-heart, .global-action__item .wds-avatar.wds-avatar--square:hover::after {
         background-color: transparent;
     }
     .global-action__icon:hover {
@@ -776,10 +757,8 @@ body.skin-fandomdesktop {
     }
 }
 body.skin-fandomdesktop {
-    .fandom-community-header,
-    .fandom-sticky-header {
-        .wds-dropdown__placeholder,
-        a {
+    .fandom-community-header, .fandom-sticky-header {
+        .wds-dropdown__placeholder, a {
             text-decoration: none;
             &:hover, &:focus, &:active {
                 color: var(--l);
@@ -813,8 +792,7 @@ body.skin-fandomdesktop {
     }
     .fandom-community-header__local-navigation {
         container: navbar / inline-size;
-        .navigation-item-icon,
-        .wds-tabs__tab-label .wds-icon:not(.wds-dropdown__toggle-chevron) {
+        .navigation-item-icon, .wds-tabs__tab-label .wds-icon:not(.wds-dropdown__toggle-chevron) {
             display: none;
         }
         .first-level-item a {
@@ -826,7 +804,6 @@ body.skin-fandomdesktop {
                 margin-left: 0;
             }
         }
-
         .wds-dropdown__content .wds-list.wds-is-linked > li > a {
             > svg {
                 flex-grow: 0;
