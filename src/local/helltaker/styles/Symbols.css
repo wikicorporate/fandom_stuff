@@ -2,7 +2,6 @@
 .fandom-community-header__local-navigation {
     .wds-dropdown:nth-child(2) {
         .wds-tabs__tab-label a::before { content: "\f11b"; }
-
         li {
             &:nth-child(1) a::before { content: "\f54c"; }
             &:nth-child(2) a::before { content: "\f004"; }
@@ -12,10 +11,8 @@
             &:nth-child(6) a::before { content: "\f518"; }
         }
     }
-
     .wds-dropdown:nth-child(3) {
         .wds-tabs__tab-label a::before { content: "\f0c0"; }
-
         li {
             &:nth-child(1) a::before { content: "\f530"; }
             &:nth-child(2) a::before { content: "\f72f"; }
@@ -25,10 +22,8 @@
             &:nth-child(6) a::before { content: "\f443"; }
         }
     }
-
     .wds-dropdown:nth-child(4) {
         .wds-tabs__tab-label a::before { content: "\f085"; }
-
         li {
             &:nth-child(1) a::before { content: "\f468"; }
             &:nth-child(2) a::before { content: "\e0b7"; }
@@ -38,10 +33,8 @@
             &:nth-child(6) a::before { content: "\f328"; }
         }
     }
-
     .wds-dropdown:nth-child(5) {
         .wds-tabs__tab-label a::before { content: "\f0a1"; }
-
         li {
             &:nth-child(1) a::before { content: "\f508"; }
             &:nth-child(2) a::before { content: "\f0e3"; }
@@ -49,10 +42,8 @@
             &:nth-child(4) a::before { content: "\f059"; }
         }
     }
-
     .wds-dropdown:nth-child(6) {
         .wds-tabs__tab-label a::before { content: "\f0f3"; }
-
         .wds-dropdown-level-nested {
             &:nth-child(1) .wds-dropdown__placeholder span::before { content: "\f024"; }
             &:nth-child(2) a::before {
