@@ -4,14 +4,12 @@
     letter-spacing: 0.1px;
     margin: 16px 4px;
 }
-
 .mainPage-Content {
     padding: 16px;
     align-items: center;
     justify-content: center;
     vertical-align: middle;
 }
-
 .mainPage-Title {
     margin: 0;
     position: relative;
@@ -36,7 +34,6 @@
 .button-alpha {
     opacity: 1;
     transition: 0.3s;
-
     &:hover {
         opacity: 0.5;
     }
@@ -45,7 +42,6 @@
 /* Кнопки с увеличением размера и белой тенью */
 .button-size-shadow-w {
     transition: 0.3s ease;
-
     &:hover {
         transition: 0.3s ease-out;
         position: relative;
@@ -58,7 +54,6 @@
 /* Наводка - Фильтр сепии */
 .to_sep > img {
     transition: ease-in-out 0.2s;
-
     &:hover {
         filter: sepia(100%);
     }
@@ -67,7 +62,6 @@
 /* Наводка - Фильтр тени (под ссылкой) */
 .to_shad > a > img {
     transition: ease-in-out 0.2s;
-
     &:hover {
         filter: drop-shadow(0 0 5px #ffd609);
     }
