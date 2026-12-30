@@ -395,7 +395,7 @@ body .lightboxContainer {
                 }
             }
         }
-        :is(.LightboxHeader, .share) :is(.see-full-size-link, .share-button, .more-info-button, .more-info-close) {
+        :is(.LightboxHeader, .share) :is(.see-full-size-link, .share-button, .more-info-button, .more-info-close, button.collections-save-button) {
             border: none;
             display: inline-flex;
             font-size: 12px;
