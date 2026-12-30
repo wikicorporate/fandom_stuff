@@ -5,7 +5,6 @@
         li:nth-child(1) a::before { content: "\f53f"; }
         li:nth-child(2) a::before { content: "\f7a6"; }
     }
-
     .wds-dropdown:nth-child(3) {
         .wds-tabs__tab-label a::before { content: "\f0c0"; }
         li:nth-child(1) a::before { content: "\f004"; }
@@ -13,7 +12,6 @@
         li:nth-child(3) a::before { content: "\f5d2"; }
         li:nth-child(4) a::before { content: "\f005"; }
     }
-
     .wds-dropdown:nth-child(4) {
         .wds-tabs__tab-label a::before { content: "\f87c"; }
         .wds-dropdown-level-nested:nth-child(1) a::before { content: "\f518"; }
@@ -21,10 +19,8 @@
         .wds-dropdown-level-nested:nth-child(3) a::before { content: "\f001"; }
         li:nth-child(4) a::before { content: "\f04b"; }
     }
-
     .wds-dropdown:nth-child(5) {
         .wds-tabs__tab-label a::before { content: "\f0a1"; }
-
         li {
             &:nth-child(1) a::before { content: "\f508"; }
             &:nth-child(2) a::before { content: "\f0e3"; }
@@ -34,10 +30,8 @@
             &:nth-child(6) a::before { content: "\f059"; }
         }
     }
-
     .wds-dropdown:nth-child(6) {
         .wds-tabs__tab-label a::before { content: "\f0f3"; }
-
         .wds-dropdown-level-nested {
             &:nth-child(1) .wds-dropdown__placeholder span::before { content: "\f024"; }
             &:nth-child(2) a::before {
