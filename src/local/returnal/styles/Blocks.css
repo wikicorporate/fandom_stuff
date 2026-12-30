@@ -51,7 +51,6 @@
         --wds-secondary-button-label-color: var(--s);
         --wds-secondary-button-label-color--hover: var(--rl);
     }
-
     .fandom-sticky-header__sitename {
         position: relative;
         display: flex;
@@ -97,8 +96,7 @@
             }
         }
     }
-    .fandom-sticky-header__sitename,
-    .fandom-community-header__local-navigation .wds-dropdown {
+    .fandom-sticky-header__sitename, .fandom-community-header__local-navigation .wds-dropdown {
         &::before, &::after {
             content: "";
             display: block;
@@ -219,8 +217,7 @@
         }
     }
 }
-.fandom-community-header .wds-dropdown__toggle-chevron,
-.wds-dropdown-chevron {
+.fandom-community-header .wds-dropdown__toggle-chevron, .wds-dropdown-chevron {
     fill: currentColor !important;
     transition: all 0s !important;
 }
