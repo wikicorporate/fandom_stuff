@@ -1,24 +1,19 @@
 /* Инфобоксы */
 .page-content .portable-infobox {
-    .pi-title,
-    .pi-header {
+    .pi-title, .pi-header {
         border-image: var(--gb) 10 / 10px / 5px stretch !important;
     }
-
     .pi-title {
         font-size: 20px;
     }
-
     .pi-header {
         font-size: 18px;
         margin: 10px 0 14px;
-
         &:first-child {
             position: relative;
             z-index: 1;
         }
     }
-
     .pi-data-label {
         font-size: 16px;
     }
@@ -32,14 +27,12 @@
     padding: 5px;
     background-color: var(--p);
     border-image: var(--gb) 10 / 10px / 5px stretch;
-
     .t-quote__game-description {
         font-size: 19px;
         font-family: var(--font);
         color: var(--s);
         text-wrap: pretty;
     }
-
     .t-quote__game-image {
         justify-self: end;
     }
@@ -51,7 +44,6 @@
     cursor: help;
     color: var(--auto);
     border-bottom: var(--p-2a);
-
     span[title="В Пустошах"] { --auto: var(--barrens); }
     span[title="В Глене"] { --auto: var(--glen); }
     span[title="В Пристанище"] { --auto: var(--refuge); }
