@@ -170,6 +170,9 @@ html:not(.ve-active) .page.has-right-rail {
                 transform: translate(-50%, -50%) rotate(90deg);
             }
         }
+        &:has(.AchievementsModule) .rail-module:last-child {
+            margin-bottom: 18px;
+        }
         &.is-rail-hidden {
             width: 0;
             .rail-tabs-strip {
@@ -214,9 +217,6 @@ html:not(.ve-active) .page.has-right-rail {
                 .recent-wiki-activity__page-title {
                     white-space: unset;
                 }
-            }
-            .rail-module:last-child {
-                margin-bottom: 18px;
             }
             #rail-tab-panel-overview:not(:has(.content-review__widget)), #WikiaRail.is-ready, .sticky-modules-wrapper, .rail-module, .module, .custom-rail-modules {
                 position: relative;
