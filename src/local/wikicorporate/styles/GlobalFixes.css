@@ -744,8 +744,9 @@ body.skin-fandomdesktop {
             .divider {
                 background-color: transparent;
             }
-            .search-app__suggestion:hover, .search-app__suggestion--active {
+            .search-app__suggestion:hover, .search-app__suggestion--active, .search-app__suggestion--active a {
                 text-decoration: none;
+                color: var(--s);
             }
             .search-app__suggestion-link {
                 color: var(--l);
@@ -776,8 +777,7 @@ body.skin-fandomdesktop {
         &, a {
             color: var(--pt);
         }
-        .fandom-community-header__top-container,
-        .fandom-community-header__local-navigation {
+        .fandom-community-header__top-container, .fandom-community-header__local-navigation {
             margin-left: 8px;
         }
         .fandom-community-header__top-container {
