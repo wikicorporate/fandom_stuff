@@ -290,7 +290,7 @@ body.skin-fandomdesktop {
             }
         }
         .mw-changeslist-links span::before {
-            color: var(--pt);
+            color: var(--pt) !important;
         }
         :is(.mw-contributions-list li, .mw-pager-navigation-bar) {
             border-radius: var(--br-14);
